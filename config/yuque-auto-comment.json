@@ -1,0 +1,12 @@
+{
+  "yuque": {
+    "token": "YOUR_TOKEN_HERE",
+    "space": "NOVA"
+  },
+  "cron": {
+    "intervalMinutes": 3
+  },
+  "comment": {
+    "enabled": true
+  }
+}
